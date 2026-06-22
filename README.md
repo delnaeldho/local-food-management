@@ -139,6 +139,6 @@ streamlit run streamlit/app.py
 ---
 
 
-Internship Project – Local Food Wastage Management System
+Project – Local Food Wastage Management System
 
 Developed using Python, SQL, Data Analytics, and Streamlit.
