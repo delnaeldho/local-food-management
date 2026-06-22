@@ -1,0 +1,49 @@
+======================================================================
+STEP 1: LOAD RAW DATA
+======================================================================
+Providers: 1000 rows, 6 columns
+Receivers: 1000 rows, 5 columns
+Food_Listings: 1000 rows, 9 columns
+Claims: 1000 rows, 5 columns
+
+======================================================================
+STEP 2: DATA CLEANING & VALIDATION
+======================================================================
+Providers: 0 total null values
+Receivers: 0 total null values
+Food_Listings: 0 total null values
+Claims: 0 total null values
+Providers duplicate Provider_ID: 0
+Receivers duplicate Receiver_ID: 0
+Food_Listings duplicate Food_ID: 0
+Claims duplicate Claim_ID: 0
+Food_Listings rows with unknown Provider_ID: 0
+Claims rows with unknown Food_ID: 0
+Claims rows with unknown Receiver_ID: 0
+Food_Listings rows with Quantity <= 0: 0
+
+======================================================================
+STEP 3: DESCRIPTIVE STATISTICS
+======================================================================
+Total food quantity listed: 25,794
+Average quantity per listing: 25.8
+Median quantity per listing: 26.0
+Listing date range: 2025-03-16 to 2025-03-30
+Claim date range: 2025-03-01 to 2025-03-21
+Total claims: 1000
+Distinct providers with listings: 637
+Distinct receivers who claimed food: 624
+
+======================================================================
+STEP 4: GENERATING CHARTS
+======================================================================
+
+======================================================================
+STEP 5: KEY INSIGHTS
+======================================================================
+1. 'Restaurant' contributes the largest total quantity of food.
+2. 'New Carol' has the highest number of individual food listings.
+3. 'Vegetarian' is the most common food type among listings.
+4. 'Breakfast' is the meal type claimed most often.
+5. Only 33.9% of claims reach 'Completed' status -- the remainder are Pending or Cancelled, indicating a meaningful coordination gap.
+6. 353 food listings (35.3%) have never received a single claim and represent at-risk surplus.
